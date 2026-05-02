@@ -42,7 +42,7 @@ The project demonstrates practical skills in **data collection, preprocessing, a
 ## 📂 Project Structure
 
 ```
-├── main.py                # Main script
+├── assignment.py                # Main script
 ├── cleaned_leads.xlsx     # Output file (generated)
 └── README.md              # Project documentation
 ```
